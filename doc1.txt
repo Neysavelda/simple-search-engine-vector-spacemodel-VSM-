@@ -1,0 +1,5 @@
+Machine learning is a branch of artificial intelligence that enables computers to learn from data.
+Instead of being explicitly programmed, machines improve their performance through experience.
+Common algorithms include decision trees, neural networks, and support vector machines.
+Deep learning uses multiple layers of neural networks to process complex patterns in data.
+Applications of machine learning include image recognition, natural language processing, and recommendation systems.

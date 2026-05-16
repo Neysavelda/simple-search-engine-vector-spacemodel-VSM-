@@ -1,0 +1,5 @@
+A database is an organized collection of structured data stored electronically in a computer system.
+Relational databases use tables to store data and SQL to query and manipulate information.
+NoSQL databases provide flexible data models suitable for unstructured or semi-structured data.
+Database management systems ensure data integrity, security, and efficient access to information.
+Indexing techniques improve query performance by allowing faster data retrieval operations.
